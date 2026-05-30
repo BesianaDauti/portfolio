@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Programming Student</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;600;900&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container">
+        <div class="logo">BESIANA DAUTI</div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>
+              Hi, I’m Besiana
+              <span>Full-Stack Developer</span>
+            </h1>
+            <p>
+              Computer Science student focused on building web applications with
+              ASP.NET Core, SQL Server, JavaScript, and React.
+            </p>
+            <div class="cta-buttons">
+              <a href="#projects" class="btn btn-primary">View My Work</a>
+              <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="code-window">
+              <div class="window-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+              <div class="code-content">
+                <div class="code-line">
+                  <span class="keyword">const</span>
+                  <span class="function">developer</span> = {
+                </div>
+                <div class="code-line">
+                  name: <span class="string">'Programming Student'</span>,
+                </div>
+                <div class="code-line">
+                  passion: <span class="string">'Full-Stack Development'</span>,
+                </div>
+                <div class="code-line">
+                  skills: [<span class="string">'JavaScript'</span>,
+                  <span class="string">'C#'</span>,
+                  <span class="string">'ASP.NET'</span>],
+                </div>
+                <div class="code-line">
+                  currentlyLearning: <span class="string">'React.js'</span>
+                </div>
+                <div class="code-line">};</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Technical <span>Skills</span></h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <h3>Frontend Development</h3>
+            <p>
+              Building responsive and user-friendly web interfaces with modern
+              frontend technologies and clean UI design principles.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">⚙️</div>
+            <h3>Backend Development</h3>
+            <p>
+              Developing secure APIs, authentication systems, and business logic
+              using the .NET ecosystem.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">C#</span>
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">REST API</span>
+              <span class="tag">JWT</span>
+              <span class="tag">SignalR</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🗄️</div>
+            <h3>Database & Cloud</h3>
+            <p>
+              Designing relational databases, managing data efficiently, and
+              deploying applications to cloud platforms.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">SQL Server</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Entity Framework</span>
+              <span class="tag">AWS</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🚀</div>
+            <h3>Tools & Workflow</h3>
+            <p>
+              Using modern development tools, version control, and design
+              software throughout the software development lifecycle.
+            </p>
+            <div class="skill-tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Swagger</span>
+            </div>
+          </div>
+        </div>
+        <div class="additional-skills reveal">
+          <h3>Additional Technologies</h3>
+
+          <div class="skill-tags">
+            <span class="tag">Docker</span>
+            <span class="tag">VMware</span>
+            <span class="tag">Proxmox</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Postman</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="certificates">
+      <div class="container">
+        <h2 class="section-title reveal">
+          Certifications <span>& Learning</span>
+        </h2>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">☁️</div>
+            <h3>AWS Cloud Practitioner</h3>
+            <p>
+              Cloud computing fundamentals, AWS services, deployment models, and
+              cloud architecture.
+            </p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🐘</div>
+            <h3>PHP & MySQL</h3>
+            <p>
+              Backend web development, databases, and dynamic web applications.
+            </p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>WordPress Development</h3>
+            <p>Website development, CMS management, themes, and plugins.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">📚</div>
+            <h3>JavaScript Course</h3>
+            <p>
+              Advanced JavaScript concepts and modern frontend development. (In
+              Progress)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+        <div class="project-card reveal">
+          <div class="project-content">
+            <div class="project-header">
+              <h3>API Rate Limiting & Abuse Protection</h3>
+              <span class="project-status">In Progress...</span>
+            </div>
+            <p>
+              A full-stack SaaS platform designed to protect APIs from abuse
+              through advanced rate limiting, API key management, subscription
+              plans, and real-time monitoring. Users can track remaining
+              requests, view usage statistics, upgrade plans, and receive live
+              updates through SignalR. The system includes authentication,
+              Stripe payments, abuse detection, and an administrative dashboard.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">ASP.NET Core 9</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">Entity Framework</span>
+              <span class="tech-tag">SignalR</span>
+              <span class="tech-tag">Stripe</span>
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">JWT</span>
+            </div>
+            <div class="project-links1">
+              <a
+                href="https://github.com/BesianaDauti/rate-limiter-api"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pr btn-pr-secondary"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="http://ratelimiter-frontend-012619468189-eu-north-1-an.s3-website.eu-north-1.amazonaws.com/"
+                target="_blank"
+                class="btn-pr btn-pr-primary"
+              >
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-content">
+            <div class="project-header">
+              <h3>Docker Code Lab</h3>
+              <span class="project-status">Completed</span>
+            </div>
+            <p>
+              An online code execution platform that allows users to run Python
+              and C# code securely inside isolated Docker containers. Each
+              authenticated user receives a dedicated sandbox with resource
+              limits, timeout protection, container lifecycle management, and
+              real-time execution results.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">ASP.NET Core</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">Containerization</span>
+              <span class="tech-tag">Sandboxing</span>
+              <span class="tech-tag">Code Execution</span>
+            </div>
+            <div class="project-links1">
+              <a
+                href="https://github.com/BesianaDauti/dockerlab"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pr btn-pr-secondary"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="https://github.com/BesianaDauti/dockerlab#screenshots"
+                target="_blank"
+                class="btn-pr btn-pr-primary"
+              >
+                Screenshots
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-content">
+            <div class="project-header">
+              <h3>Flag Quiz Game</h3>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <p>
+              An educational web application that helps users learn world
+              geography through country flag recognition. Players can choose
+              continents, difficulty levels, and test their knowledge while
+              scores are stored in a SQL Server database. The application
+              integrates external country data and flag resources through REST
+              APIs.
+            </p>
+
+            <div class="tech-stack">
+              <span class="tech-tag">ASP.NET Core 7</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">Entity Framework</span>
+              <span class="tech-tag">RestCountries API</span>
+            </div>
+
+            <div class="project-links1">
+              <a
+                href="https://github.com/BesianaDauti/FlagQuizGame"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pr btn-pr-secondary"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="https://github.com/BesianaDauti/FlagQuizGame#-screenshots"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pr btn-pr-primary"
+              >
+                Screenshots
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="more-projects">
+          <a href="projects.html" class="btn-pr btn-pr-primary">
+            View More Projects
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content reveal">
+          <h2 class="section-title">Let's <span>Connect</span></h2>
+
+          <p>
+            I'm always open to discussing new projects, collaboration
+            opportunities, and software development ideas. Feel free to reach
+            out through email, GitHub, or LinkedIn.
+          </p>
+
+          <a href="mailto:besianadautiii@gmail.com" class="btn btn-primary">
+            Send Me an Email
+          </a>
+
+          <div class="social-links">
+            <!-- GitHub -->
+            <a
+              href="https://github.com/BesianaDauti"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              title="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/besianadauti"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              title="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <!-- Email -->
+            <a
+              href="mailto:besianadautiii@gmail.com"
+              class="social-link"
+              title="Email"
+            >
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Portfolio. Crafted with passion and code.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Scroll reveal animation
+      const reveals = document.querySelectorAll(".reveal");
+
+      function revealOnScroll() {
+        const windowHeight = window.innerHeight;
+        const revealPoint = 100;
+
+        reveals.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+
+          if (elementTop < windowHeight - revealPoint) {
+            element.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealOnScroll);
+      revealOnScroll(); // Initial check
+
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll("nav a");
+
+      window.addEventListener("scroll", () => {
+        let current = "";
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.clientHeight;
+
+          if (scrollY >= sectionTop - 200) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href").slice(1) === current) {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
